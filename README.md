@@ -24,21 +24,3 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-**Strengths:**
-- Writing clean, well-organized, and maintainable code structure
-- Understanding of OOP principles (Java)
-- Building UI and app logic in Flutter
-- Designing and managing databases (SQL)
-- Eager learner, currently expanding into backend development
-
----
-
-### 📫 Connect with me
-
-<p align="left">
-  📧 Email: <a href="mailto:breadeat296@gmail.com">Mail</a>
-</p>
-
----
-
-<p align="center"><i>Thanks for visiting my profile! 🚀</i></p>
