@@ -33,19 +33,6 @@
 
 ---
 
-### 🚀 Projects
-
-> 🔧 *Projects coming soon — currently building my portfolio! Check back for Flutter and Java apps.*
-
-<!--
-Once you have projects, replace the line above with entries like this:
-
-#### 📱 [Project Name](https://github.com/YOUR_USERNAME/project-repo)
-Short one-line description of what the project does and what you used to build it.
--->
-
----
-
 ### 📫 Connect with me
 
 <p align="left">
