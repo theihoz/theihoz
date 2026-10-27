@@ -1,26 +1,32 @@
-<h1 align="center">Hi 👋, I'm Tran Thai Hoa</h1>
-<h3 align="center">University Student | Aspiring Mobile & Software Developer</h3>
+# Tran Thai Hoa
 
-<p align="center">
-  🎓 Currently studying at university, building a strong foundation in software development<br/>
-  📱 Learning <b>Flutter</b> for cross-platform mobile apps<br/>
-  ☕ Comfortable with <b>Java</b> and solid on code structure & clean architecture<br/>
-  🗄️ Skilled in <b>Database</b> design & management (SQL)<br/>
-  🐍 Use <b>Anaconda</b> for Python & data-related work<br/>
-  🌱 Actively building projects to grow my portfolio<br/>
-</p>
+Software Engineering student at **Gia Dinh University**, based in Ho Chi Minh City. Cohort K18, with expected graduation in **2027**.
 
----
+I build student projects across web development, mobile applications and data analysis. I am currently participating in the **AWS First Cloud AI Journey Workforce Bootcamp** and developing my foundations in cloud computing.
 
-### 🛠️ Skills
+I am seeking a **Web Development Internship**, with an interest in internal applications and training platforms.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+## Selected projects
+
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [Career AI](https://github.com/theihoz/ML) | Career and salary data processing, regression modelling, and batch analysis with tables and visualisations. | Python, TensorFlow/Keras, Pandas, NumPy |
+| [SmartNote](https://github.com/theihoz/smartnote) | A three-member student project: an Android note-taking app with offline storage and REST API synchronisation. [Demo APK](https://github.com/theihoz/smartnote/releases/latest). | Flutter, Dart, Node.js/Express, SQLite |
+| [MediaDock](https://github.com/theihoz/MediaDock) | A Windows desktop prototype for managing a local media stack through a Flutter client and Node.js gateway. | Flutter, Node.js, Docker |
+
+## Skills and learning
+
+- **Web foundations:** HTML, CSS, JavaScript and Vue 3.
+- **Programming and data:** Java, Python, SQL, data preprocessing and visualisation.
+- **Development practice:** Git/GitHub, REST API integration, basic testing and technical documentation.
+- **Cloud learning:** AWS fundamentals through First Cloud AI Journey.
+
+## Education and activities
+
+- **Gia Dinh University** — Software Engineering, cohort K18; 2024–2027 expected.
+- **AWS First Cloud AI Journey** — Workforce Bootcamp participant, September 2026–present.
+
+## Contact
+
+[hoatranthai2906@gmail.com](mailto:hoatranthai2906@gmail.com)
 
