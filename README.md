@@ -4,7 +4,6 @@ Software Engineering student at **Gia Dinh University**, based in Ho Chi Minh Ci
 
 I build student projects across web development, mobile applications and data analysis. I am currently participating in the **AWS First Cloud AI Journey Workforce Bootcamp** and developing my foundations in cloud computing.
 
-I am seeking a **Web Development Internship**, with an interest in internal applications and training platforms.
 
 ## Selected projects
 
